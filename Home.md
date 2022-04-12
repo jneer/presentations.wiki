@@ -1,6 +1,6 @@
 Welcome to the presentations wiki!
 
-$`\frac{1}{\sqrt{x}}`$
+$\frac{1}{\sqrt{x}}$
 
 Display math:
 
