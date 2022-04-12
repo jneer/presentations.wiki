@@ -8,6 +8,8 @@ Display math:
 e^{i\pi} + 1 = 0
 ```
 
+1+\sqrt{x^3}
+
 $$
 \frac{1}{\sqrt{x}}
 $$
