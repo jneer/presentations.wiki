@@ -8,8 +8,8 @@ Display math:
 e^{i\pi} + 1 = 0
 ```
 
-\[
+$$
 \frac{1}{\sqrt{x}}
-\]
+$$
 
 and line math $`a^2 + b^2 = c^2`$.
